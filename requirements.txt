@@ -1,0 +1,5 @@
+earthengine-api>=1.4
+geopandas>=1.0
+pyogrio>=0.10
+pandas>=2.2
+requests>=2.32
